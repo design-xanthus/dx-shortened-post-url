@@ -1,6 +1,6 @@
 <?php
 /*
-Plugin Name:dx Shortened Post URL
+Plugin Name:dX Shortened Post URL
 Plugin URI:
 Description: ブロックエディタで短縮URLを表示、コピーができるだけのシンプル軽量なプラグイン。
 Version: 1.0
