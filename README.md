@@ -7,7 +7,6 @@ Tested up to: 7.1
 Requires PHP: 8.4
 Stable tag: 1.0.0
 License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 投稿の編集画面で短縮URLを表示、コピーができるだけのシンプル軽量なプラグイン。
 
 == Description ==
